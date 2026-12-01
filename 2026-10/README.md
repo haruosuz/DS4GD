@@ -52,7 +52,7 @@
 - 2027-01-12 No. 13 - 最終レポート Final report
   - [scripts_ds4gd.zip](https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip) my_ds4gd_report.R
   - 最終課題 [assignment final](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-final)
-- 2027-01-19 No. 14 - 最終回 final class
+- 2027-01-19 No. 14 - [Online] 最終回 final class
   - 最終発表 [Final presentation](#final-presentation)
 
 ----------
