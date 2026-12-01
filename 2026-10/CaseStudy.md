@@ -107,6 +107,23 @@ https://github.com/haruosuz/DS4GD/blob/master/CaseStudy.md#assignment-1
 
 **my_assignment_4_align.R**
 
+----------
+## assignment 8
+**課題8 「Midterm report」**
+
+**my_ds4gd_report.R**
+
+これまでの課題を統合して、中間レポートを作成する。  
+Integrate the previous assignments to create a midterm report.  
+
+レポートは、以下のスクリプトからコードをコピーし、それを自分のスクリプトに貼り付けて編集することで作成します。  
+The report will be created by copying the code from the script below, pasting it into your script, and editing it.  
+```
+my_assignment_1_dna1.R
+my_assignment_2_dna2.R
+my_assignment_4_align.R
+```
+
 #### R Script Usage and Assignment Submission
 次のURLからRスクリプトをダウンロードする。  
 Download the R script from the following URL.  
@@ -130,23 +147,6 @@ Submit the `.html` file as your assignment in K-LMS.  ](https://lms.keio.jp/)
 
 編集・作成したファイルは別のディレクトリに保存・バックアップすることをおすすめします。  
 Please save and backup your edited/created files in a separate directory.  
-
-----------
-## assignment 8
-**課題8 「Midterm report」**
-
-**my_ds4gd_report.R**
-
-これまでの課題を統合して、中間レポートを作成する。  
-Integrate the previous assignments to create a midterm report.  
-
-レポートは、以下のスクリプトからコードをコピーし、それを自分のスクリプトに貼り付けて編集することで作成します。  
-The report will be created by copying the code from the script below, pasting it into your script, and editing it.  
-```
-my_assignment_1_dna1.R
-my_assignment_2_dna2.R
-my_assignment_4_align.R
-```
 
 ----------
 ## assignment 9
@@ -237,12 +237,5 @@ my_assignment_4_align.R
 my_assignment_5_msa_tree.R
 ```
 
-また、最終発表として、レポートの解説動画（`.mp4`ファイル）を K-LMS にて提出する。  
-In addition, submit a video (`.mp4` file) explaining your report as the final presentation via K-LMS.  
-
 ----------
-
-
-
-
 
