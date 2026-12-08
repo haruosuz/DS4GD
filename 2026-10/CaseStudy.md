@@ -13,8 +13,7 @@
 - [assignment 4](#assignment-4) 課題4 「DNA Sequence Statistics (2)」
 - [assignment 7](#assignment-7) 課題7 「Pairwise Sequence Alignment」
 - [assignment 8](#assignment-8) 課題8 「Midterm report」
-- [assignment 9](#assignment-9) 課題9 「Phylogenetic Tree Inference using UPGMA」
-- [assignment 10](#assignment-10) 課題10 「Guest speaker」
+- [assignment 10](#assignment-10) 課題10 「Phylogenetic Tree Inference using UPGMA」
 - [assignment 12](#assignment-12) 課題12 「Multiple Alignment and Phylogenetic Trees」
 - [assignment final](#assignment-final) 最終課題 「final report & video presentation」
 
@@ -149,8 +148,8 @@ Submit the `.html` file as your assignment in K-LMS.  ](https://lms.keio.jp/)
 Please save and backup your edited/created files in a separate directory.  
 
 ----------
-## assignment 9
-**課題9 「Phylogenetic Tree Inference using UPGMA」**
+## assignment 10
+**課題10 「Phylogenetic Tree Inference using UPGMA」**
 
 [非加重結合法](https://ja.wikipedia.org/wiki/非加重結合法)を用いた系統樹の推定に使用する複数（4つ以上）の相同配列を同定する。  
 Identify multiple (4 or more) homologous sequences to be used for phylogenetic tree inference using [UPGMA](https://en.wikipedia.org/wiki/UPGMA).  
@@ -205,13 +204,6 @@ The R script will generate the following output files.
 - `myTree.pdf`: Phylogenetic tree in PDF format.
 - `myTree.tre`: Phylogenetic tree in Newick format.
 - `myTable.tsv`: Sequence information, including length and annotations.
-
-----------
-## assignment 10
-**課題10 「Guest speaker」**
-
-本日の特別講演で印象に残った点を挙げてください。また、その内容があなたの興味・関心とどのように関係しているかも教えてください。  
-Please describe the points from today's special lecture that left an impression on you. Also, explain how the content relates to your own interests or concerns.  
 
 ----------
 ## assignment 12
