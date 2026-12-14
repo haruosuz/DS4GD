@@ -155,18 +155,20 @@ BLAST検索の実行
 #### FASTA File Preparation for the R Script
 ダウンロードしたファイルを結合し、結合後のファイル名を `myAA.fasta` とする。  
 Combine the downloaded files and name the merged file `myAA.fasta`.  
-```
-cd ~/Downloads/scripts_ds4gd/my_tree_aa
-cat sequence.fasta seqdump.txt > myAA.fasta
-```
 
-以下のスクリプトを開き、著者名を変更して、FASTA ファイルを差し替える。  
-Open the following script, change the author name, and replace the FASTA file.  
+ダウンロードした2つのファイル（`sequence.fasta` と `seqdump.txt`）をテキストエディタ（RStudioなど）で開き、中身をコピー＆ペーストして1つのファイルに結合し、`myAA.fasta` という名前で `scripts_ds4gd/my_tree_aa/` ディレクトリ内に保存する。  
+Open the two downloaded files (`sequence.fasta` and `seqdump.txt`) in a text editor (such as RStudio), copy and paste their contents to merge them into a single file, and save it as `myAA.fasta` inside the `scripts_ds4gd/my_tree_aa/` directory.  
 
-scripts_ds4gd/my_tree_aa/my_tree_aa.R
+以下のスクリプトを開き、著者名を変更する。  
+Open the following script and change the author name.  
+
+`scripts_ds4gd/my_tree_aa/my_tree_aa.R`
 ```
 #' author: '@Haruo_Suzuki'
 ```
+
+先ほど作成したFASTAファイルを読み込むコードは以下の通り（変更不要）。  
+The code to load the created FASTA file is as follows (no modification needed).  
 ```
 file.fasta <- "myAA.fasta" # FASTA file of protein (amino acid) sequences
 ```
@@ -186,12 +188,8 @@ The R script will generate the following output files.
 Download the R script from the following URL.  
 https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip
 
-圧縮ファイルを解凍し、ディレクトリに移動する。  
-unzip the compressed file and change to the directory.  
-```
-unzip scripts_ds4gd.zip
-cd scripts_ds4gd/
-```
+ダウンロードした圧縮ファイル（`scripts_ds4gd.zip`）を展開（解凍）し、ディレクトリ（`scripts_ds4gd`）に移動する。  
+Extract (unzip) the downloaded compressed file (`scripts_ds4gd.zip`), and change to the directory (`scripts_ds4gd`).  
 
 [RStudioでRスクリプトを開き、編集し、保存する。  
 Open, edit, and save the R script in RStudio.  ](https://r4ds.hadley.nz/workflow-scripts.html)
