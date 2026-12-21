@@ -14,7 +14,7 @@
 - [assignment 7](#assignment-7) 課題7 「Pairwise Sequence Alignment」
 - [assignment 8](#assignment-8) 課題8 「Midterm report」
 - [assignment 10](#assignment-10) 課題10 「Phylogenetic Tree Inference using UPGMA」
-- [assignment 12](#assignment-12) 課題12 「Multiple Alignment and Phylogenetic Trees」
+- [assignment 11](#assignment-11) 課題11 「Multiple Alignment and Phylogenetic Trees」
 - [assignment final](#assignment-final) 最終課題 「final report & video presentation」
 
 ----------
@@ -183,6 +183,12 @@ The R script will generate the following output files.
 - `myTree.tre`: Phylogenetic tree in Newick format.
 - `myTable.tsv`: Sequence information, including length and annotations.
 
+----------
+## assignment 11
+**課題11 「Multiple Alignment and Phylogenetic Trees」**
+
+**my_assignment_5_msa_tree.R**
+
 #### R Script Usage and Assignment Submission
 次のURLからRスクリプトをダウンロードする。  
 Download the R script from the following URL.  
@@ -204,12 +210,6 @@ Submit the `.html` file as your assignment in K-LMS.  ](https://lms.keio.jp/)
 Please save and backup your edited/created files in a separate directory.  
 
 ----------
-## assignment 12
-**課題12 「Multiple Alignment and Phylogenetic Trees」**
-
-**my_assignment_5_msa_tree.R**
-
-----------
 ## assignment final
 **最終課題 「final report & video presentation」**
 
@@ -228,4 +228,6 @@ my_assignment_5_msa_tree.R
 ```
 
 ----------
+
+
 
