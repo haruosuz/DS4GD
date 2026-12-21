@@ -44,11 +44,11 @@
   - 系統樹の一般的構造 [The general structure of a phylogenetic tree](https://pmc.ncbi.nlm.nih.gov/articles/PMC11117635/#bioengineering-11-00480-f001)
   - 課題10 [assignment 10](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-10)
   - [scripts_ds4gd.zip](https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip) my_tree_aa/my_tree_aa.R
-- 2026-12-22 No. 11 - [Online] 外群 Outgroup
-- 湘南藤沢キャンパス一斉休業 Office closed（12/28～1/5）※1月5日は授業
-- 2027-01-05 No. 12 - 多重整列と系統樹 Multiple Alignment and Phylogenetic trees
+- 2026-12-22 No. 11 - [Online] 多重整列と系統樹 Multiple Alignment and Phylogenetic trees
   - [scripts_ds4gd.zip](https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip) my_chapter5_msa_tree.R
-  - 課題12 [assignment 12](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-12)
+  - 課題11 [assignment 11](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-11)
+- 湘南藤沢キャンパス一斉休業 Office closed（12/28～1/5）※1月5日は授業
+- 2027-01-05 No. 12 - 外群 Outgroup
 - 2027-01-12 No. 13 - 最終レポート Final report
   - [scripts_ds4gd.zip](https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip) my_ds4gd_report.R
   - 最終課題 [assignment final](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-final)
