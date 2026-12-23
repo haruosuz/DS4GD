@@ -47,7 +47,6 @@
 - 2026-12-22 No. 11 - [Online] 多重整列と系統樹 Multiple Alignment and Phylogenetic trees
   - 課題11 [assignment 11](https://github.com/haruosuz/DS4GD/blob/master/2026-10/CaseStudy.md#assignment-11)
   - [scripts_ds4gd.zip](https://github.com/haruosuz/DS4GD/raw/master/2026-10/scripts_ds4gd.zip) my_assignment_5_msa_tree.R
-- 2026-12-27 ～ 2027-01-04 K-LMS停止期間 / K-LMS Suspension Period (9:00 a.m. Dec 27 to morning Jan 4, tentative)
 - 湘南藤沢キャンパス一斉休業 Office closed（12/28～1/5）※1月5日は授業
 - 2027-01-05 No. 12 - 外群 Outgroup
 - 2027-01-12 No. 13 - 最終レポート Final report
